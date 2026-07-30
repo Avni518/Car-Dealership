@@ -38,3 +38,7 @@ npm test
 * **Tools Used:** Google Gemini
 * **How I used it:** I used Gemini to troubleshoot Jest test timeouts with MongoDB Atlas, structure my API middlewares (JWT and Admin roles), and generate boilerplate code for the React + Tailwind frontend.
 * **Impact on Workflow:** AI significantly sped up my debugging process, especially for tricky asynchronous test teardowns and SSL network errors, allowing me to maintain a strict TDD workflow.
+
+## Application Preview
+
+![Car Dealership Dashboard](./frontend/src/assets/dashboard.png.png)
